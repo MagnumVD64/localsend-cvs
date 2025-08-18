@@ -1,4 +1,4 @@
-<div align="center">
+<!-- <div align="center">
   <sup>Special thanks to:</sup>
   <br><br>
   <a href="https://go.warp.dev/localsend" target="_blank">
@@ -8,7 +8,7 @@
     <br>
     <sup>Available for macOS, Linux and Windows</sup>
   </a>
-</div>
+</div> -->
 
 # LocalSend
 
